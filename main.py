@@ -3,7 +3,7 @@ from aiogram.filters import Command
 from aiogram.types import Message
 import asyncio
 
-TOKEN = "8082974514:AAFicfdLTntn3IjQPAWXtavtUcJjHUVe7og"
+TOKEN = os.getenv("BOT_TOKEN")
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
